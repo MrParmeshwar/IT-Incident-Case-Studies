@@ -13,6 +13,7 @@ Most portfolios only show finished projects. This one shows the actual troublesh
 | # | Title | Domain | Key Tools |
 |---|-------|--------|-----------|
 | 01 | [Cross-Domain Email Forwarding Failure (M365 → Google Workspace)](case-studies/01-cross-domain-email-forwarding-m365.md) | Exchange Online / Email Routing | Microsoft 365 Defender, Exchange Admin Center, Message Trace, MXToolbox |
+| 02 | [Windows Domain Login Failure Caused by Incorrect DHCP-Assigned DNS](case-studies/02-windows-domain-login-failure-dns.md) | Windows Server / Active Directory | `ipconfig`, `nslookup`, `tracert`, DHCP/DNS configuration |
 
 *(More will be added as I solve new issues.)*
 
