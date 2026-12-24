@@ -22,7 +22,7 @@ Rather than reinstalling Windows, I investigated the recovery trigger and attemp
 - The affected boot application was `\Windows\System32\winload.efi`.
 
 <!-- <img width="1599" height="899" alt="image" src="https://github.com/user-attachments/assets/efc9bf23-f135-46f9-9293-7b0bfa949530" /> -->
-![BitLocker Recovery Screen](assets/bitlocker-screen.webp) 
+![BitLocker Recovery Screen](../assets/bitlocker-screen.webp) 
 
 
 ## Investigation and Troubleshooting
@@ -88,11 +88,11 @@ winpe                   Yes
 <img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/ae3dbcae-2d1f-4c2f-93b4-a1cf241af9e7" />
 <img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/faf65630-68b1-4210-91a1-3014a72bac7f" /> -->
 
-![Troubleshooting Step 1](assets/Image-1.webp)
+![Troubleshooting Step 1](../assets/Image-1.webp)
 
-![Troubleshooting Step 2](assets/Image-2.webp)
+![Troubleshooting Step 2](../assets/Image-2.webp)
 
-![Troubleshooting Step 3](assets/Image-3.webp)
+![Troubleshooting Step 3](../assets/Image-3.webp)
 
 
 
@@ -130,7 +130,7 @@ bcdedit /enum {bootmgr}
 
 **Observation:** The `flightsigning` entry was no longer present in either boot entry.
 
-![Original command output showing both successful changes and subsequent verification](assets/bitlocker-screen.webp)
+![Original command output showing both successful changes and subsequent verification](../assets/bitlocker-screen.webp)
 <!-- <img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/8449541d-10e8-42ea-841e-ca4eee24b401" /> -->
 <!-- ![BCD Repair Verification](assets/bcd-repair-verification.webp) -->
 
