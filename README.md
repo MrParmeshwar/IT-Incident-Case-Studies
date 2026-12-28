@@ -15,6 +15,7 @@ Most portfolios only show finished projects. This one shows the actual troublesh
 | 01 | [Cross-Domain Email Forwarding Failure (M365 → Google Workspace)](case-studies/01-cross-domain-email-forwarding-m365.md) | Exchange Online / Email Routing | Microsoft 365 Defender, Exchange Admin Center, Message Trace, MXToolbox |
 | 02 | [Windows Domain Login Failure Caused by Incorrect DHCP-Assigned DNS](case-studies/02-windows-domain-login-failure-dns.md) | Windows Server / Active Directory | `ipconfig`, `nslookup`, `tracert`, DHCP/DNS configuration |
 | 03 | [Unexpected BitLocker Recovery Triggered by a BCD Configuration Change](case-studies/03-bitlocker-recovery-bcd-flightsigning.md) | Windows Security / Endpoint Encryption | BitLocker Recovery Password Viewer, AD DS, WinRE, `bcdedit` |
+| 04 | [How I Fixed a Windows PC That Became Slow and Froze After User Login](case-studies/windows-post-login-performance-degradation-and-freeze.md) | Windows Troubleshooting / System Performance | Event Viewer, PowerShell, Prefetch, Sysinternals Autoruns, Windows Registry, Process Creation Auditing |
 
 *(More will be added as I solve new issues.)*
 
